@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/orange_light"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="kembali"
+        android:backgroundTint="@color/orange_primary"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tvD"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="D"
+        android:textSize="100sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/btnBack"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <VideoView
+        android:id="@+id/videoView"
+        android:layout_width="0dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvD"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/videoControls"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/videoView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/btnRewindVideo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-5s"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/orange_dark" />
+
+        <Button
+            android:id="@+id/btnPlayVideo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Play"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/orange_primary" />
+
+        <Button
+            android:id="@+id/btnPauseVideo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pause"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/orange_primary" />
+
+        <Button
+            android:id="@+id/btnForwardVideo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+5s"
+            android:layout_margin="4dp"
+            android:backgroundTint="@color/orange_dark" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnToGallery"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gallery"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/orange_primary"
+        app:layout_constraintTop_toBottomOf="@id/videoControls" />
+
+    <Button
+        android:id="@+id/btnToSecond"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Second Activity"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/orange_primary"
+        app:layout_constraintTop_toBottomOf="@id/btnToGallery" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
